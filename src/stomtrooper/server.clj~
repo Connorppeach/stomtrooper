@@ -1,0 +1,5 @@
+(ns stomtrooper.server
+  (:import [net.minestom.server MinecraftServer]))
+
+(defonce ^MinecraftServer server (MinecraftServer/init))
+

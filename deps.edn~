@@ -1,0 +1,7 @@
+{:paths ["src"]
+ :deps {net.minestom/minestom-snapshots {:mvn/version "7135080bbc"}
+        com.lambdaisland/classpath {:mvn/version "0.6.58"}
+        org.clojure/clojure {:mvn/version "1.12.0"}}
+ :aliases {:demo {:extra-paths ["demo"]
+                  :ns-default stomtrooper.demo.core
+                  :exec-fn -main}}}

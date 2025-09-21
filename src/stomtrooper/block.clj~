@@ -1,0 +1,5 @@
+(ns stomtrooper.block
+  (:require [stomtrooper.reflection-hacks :as reflection-hacks])
+  (:import [net.minestom.server.instance.block Block]))
+
+(reflection-hacks/idiofy-static-value-class Block)
