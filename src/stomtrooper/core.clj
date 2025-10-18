@@ -63,7 +63,7 @@
           (and (:max-stack-size x) (.maxStackSize stack (:max-stack-size x)))
           (and (:custom-name x) (.customName stack (text-component (:custom-name x))))
           (and (:glowing x) (.glowing stack (:glowing x)))
-          (and (:custom-model-data x) (.customModelData stack (:custom-model-data x)))
+          ;(and (:custom-model-data x) (.customModelData stack (:custom-model-data x)))
           (.build stack))))
 
 
@@ -198,7 +198,7 @@
   (let [istack ^ItemStack (item-stack item)
         text (filterv #(not (nil? %))
                       (map #(if (instance? TextComponent %)
-                              (.content %)
+                              (.content ^TextComponent %)
                               nil) (ItemStack/textComponents istack)))
         item {:material (keyword (clojure.string/replace (.value (.key (.material istack))) #"_" "-"))}
         item (if (not (empty? text))
